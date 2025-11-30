@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Customer Demo",
+    "email": "customer@gmail.com",
+    "password": "123",
+    "role": "customer",
+    "disabled": false
+  },
+  {
+    "name": "Artisan Demo",
+    "email": "artisan@gmail.com",
+    "password": "123",
+    "role": "artisan",
+    "disabled": false
+  },
+  {
+    "name": "Admin Demo",
+    "email": "admin@gmail.com",
+    "password": "123",
+    "role": "admin",
+    "disabled": false
+  }
+]

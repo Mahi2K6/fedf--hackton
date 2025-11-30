@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Hand Painted Pottery",
+    "price": 4599,
+    "category": "Pottery",
+    "img": "/assets/1.jpg",
+    "owner": "artisan@gmail.com",
+    "margin": 0.35
+  },
+  {
+    "id": 2,
+    "name": "Eco Plant Basket",
+    "price": 2499,
+    "category": "Home Decor",
+    "img": "/assets/2.jpg",
+    "owner": "artisan@gmail.com",
+    "margin": 0.3
+  },
+  {
+    "id": 3,
+    "name": "Vintage Clay Pots Set",
+    "price": 3799,
+    "category": "Pottery",
+    "img": "/assets/3.jpg",
+    "owner": "artisan@gmail.com",
+    "margin": 0.33
+  },
+  {
+    "id": 4,
+    "name": "Handwoven Jute Mats",
+    "price": 2199,
+    "category": "Textiles",
+    "img": "/assets/4.jpg",
+    "owner": "artisan@gmail.com",
+    "margin": 0.28
+  },
+  {
+    "id": 5,
+    "name": "Traditional Baskets",
+    "price": 1999,
+    "category": "Baskets",
+    "img": "/assets/5.jpg",
+    "owner": "artisan@gmail.com",
+    "margin": 0.32
+  },
+  {
+    "id": 6,
+    "name": "Designer Clay Vase",
+    "price": 5499,
+    "category": "Vases",
+    "img": "/assets/6.jpg",
+    "owner": "artisan@gmail.com",
+    "margin": 0.4
+  }
+]
